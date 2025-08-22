@@ -1,0 +1,44 @@
+# Rasa
+/models/*
+!/models/.gitkeep          # Mantener carpeta vacía
+/__pycache__/
+/*.tar.gz                   # Archivos de modelos empaquetados
+
+# Logs
+*.log
+logs/
+docker-compose.override.yml
+
+# Docker
+docker-compose.override.yml
+*.env
+**/Dockerfile*
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+*.swp
+__pycache__/
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node modules (si aplicara)
+node_modules/
+
+# Tests temporales
+tests/__pycache__/
+
+# Otros archivos temporales
+*.tmp
+*.bak
+*.old
+*.orig
